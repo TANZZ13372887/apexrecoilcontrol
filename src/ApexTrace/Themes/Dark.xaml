@@ -1,0 +1,74 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <SolidColorBrush x:Key="WindowBase" Color="#131927"/>
+  <SolidColorBrush x:Key="DialogBase" Color="#192131"/>
+  <SolidColorBrush x:Key="Text" Color="#EDF1FA"/>
+  <SolidColorBrush x:Key="Subtle" Color="#B1BFD2"/>
+  <SolidColorBrush x:Key="InputFill" Color="#202C40"/>
+  <SolidColorBrush x:Key="ControlFill" Color="#2A374C"/>
+  <SolidColorBrush x:Key="ControlEdge" Color="#53637E"/>
+  <SolidColorBrush x:Key="Accent" Color="#91B5FF"/>
+  <SolidColorBrush x:Key="PrimaryFill" Color="#97B9FF"/>
+  <SolidColorBrush x:Key="OnPrimary" Color="#112142"/>
+  <SolidColorBrush x:Key="SelectionFill" Color="#354C70"/>
+  <SolidColorBrush x:Key="SelectionEdge" Color="#6385BA"/>
+  <SolidColorBrush x:Key="HoverFill" Color="#35445D"/>
+  <SolidColorBrush x:Key="SegmentFill" Color="#172234"/>
+  <SolidColorBrush x:Key="PanelEdge" Color="#9A526079"/>
+  <SolidColorBrush x:Key="Success" Color="#99DED1"/>
+  <SolidColorBrush x:Key="Warning" Color="#FFC896"/>
+  <SolidColorBrush x:Key="RedLabel" Color="#FFA5A5"/>
+  <SolidColorBrush x:Key="GreenLabel" Color="#88D8B0"/>
+  <SolidColorBrush x:Key="BlueLabel" Color="#A3C5FF"/>
+  <SolidColorBrush x:Key="DialogCard" Color="#243044"/>
+  <SolidColorBrush x:Key="PlotBase" Color="#182235"/>
+  <SolidColorBrush x:Key="PlotText" Color="#EBF6F8"/>
+  <SolidColorBrush x:Key="PlotMuted" Color="#ACBBCF"/>
+  <SolidColorBrush x:Key="InputTrail" Color="#FFB479"/>
+  <SolidColorBrush x:Key="PlotDot" Color="#47526B"/>
+  <SolidColorBrush x:Key="TransparentBrush" Color="Transparent"/>
+  <LinearGradientBrush x:Key="WindowWash" StartPoint="0,0" EndPoint="1,1">
+    <GradientStop Color="#192337" Offset="0"/>
+    <GradientStop Color="#141C2A" Offset="0.44"/>
+    <GradientStop Color="#192C39" Offset="1"/>
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="PanelFill" StartPoint="0,0" EndPoint="0.9,1">
+    <GradientStop Color="#F22B364D" Offset="0"/>
+    <GradientStop Color="#C31C293A" Offset="1"/>
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="BarFill" StartPoint="0,0" EndPoint="1,0.8">
+    <GradientStop Color="#C54D486E" Offset="0"/>
+    <GradientStop Color="#DA353E52" Offset="0.28"/>
+    <GradientStop Color="#C62C384B" Offset="0.66"/>
+    <GradientStop Color="#D1305361" Offset="1"/>
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="BarRim" StartPoint="0.28,0" EndPoint="0.72,1">
+    <GradientStop Color="#BEA3AED1" Offset="0"/>
+    <GradientStop Color="#686F91A8" Offset="0.4"/>
+    <GradientStop Color="#85546387" Offset="0.8"/>
+    <GradientStop Color="#7091AABB" Offset="1"/>
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="BarSheen" StartPoint="0,0" EndPoint="0,1">
+    <GradientStop Color="#3CBFD5FC" Offset="0"/>
+    <GradientStop Color="#128CACC7" Offset="0.16"/>
+    <GradientStop Color="#00FFFFFF" Offset="0.48"/>
+    <GradientStop Color="#22536786" Offset="0.85"/>
+    <GradientStop Color="#4099B7CF" Offset="1"/>
+  </LinearGradientBrush>
+  <LinearGradientBrush x:Key="PlotFill" StartPoint="0,0" EndPoint="1,0.65">
+    <GradientStop Color="#262B47" Offset="0"/>
+    <GradientStop Color="#182235" Offset="0.55"/>
+    <GradientStop Color="#162D3E" Offset="1"/>
+  </LinearGradientBrush>
+  <RadialGradientBrush x:Key="AmbientGlow" Center="0.02,0.18" GradientOrigin="0.02,0.18" RadiusX="0.72" RadiusY="0.9">
+    <GradientStop Color="#653D3D68" Offset="0"/>
+    <GradientStop Color="#00D7CEF7" Offset="1"/>
+  </RadialGradientBrush>
+  <DrawingBrush x:Key="PlotDots" TileMode="Tile" ViewportUnits="Absolute" ViewboxUnits="Absolute" Viewbox="0,0,24,24" Viewport="0,0,24,24">
+    <DrawingBrush.Drawing>
+      <GeometryDrawing Brush="{StaticResource PlotDot}">
+        <GeometryDrawing.Geometry><EllipseGeometry Center="12,12" RadiusX="0.85" RadiusY="0.85"/></GeometryDrawing.Geometry>
+      </GeometryDrawing>
+    </DrawingBrush.Drawing>
+  </DrawingBrush>
+</ResourceDictionary>

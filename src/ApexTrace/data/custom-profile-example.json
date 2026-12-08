@@ -1,0 +1,36 @@
+{
+  "Id": "example_only",
+  "Name": "自定义格式样例（非实测）",
+  "Mode": "",
+  "Version": "FORMAT-ONLY",
+  "Source": "请填写你自己的采样来源",
+  "Note": "格式示例，不代表任何武器的实际后坐力。",
+  "Rounds": 4,
+  "Rps": 10,
+  "Burst": 0,
+  "BurstDelay": 0,
+  "HotBurstDelay": 0,
+  "HeatPerShot": 0,
+  "Points": [
+    {
+      "X": 0,
+      "Y": 0
+    },
+    {
+      "X": 0.1,
+      "Y": 0.3
+    },
+    {
+      "X": 0.2,
+      "Y": 0.6
+    },
+    {
+      "X": 0.1,
+      "Y": 0.9
+    },
+    {
+      "X": 0,
+      "Y": 1.2
+    }
+  ]
+}

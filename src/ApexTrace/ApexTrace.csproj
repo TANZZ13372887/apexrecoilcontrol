@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>apexrecoilcontrol</AssemblyName>
+    <RootNamespace>ApexTrace</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.9.2</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="NAudio.Wasapi" Version="2.2.1" />
+    <PackageReference Include="HidSharp" Version="2.6.4" />
+    <Content Include="native\SDL3.dll" Link="SDL3.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="native\SDL-LICENSE.txt" Link="SDL-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="native\HidSharp-LICENSE.txt" Link="HidSharp-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="THIRD-PARTY-NOTICES.txt" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="data\weapons.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="data\audio-sources.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="data\audio-sources-v2.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="data\controller-setting-ranges.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="data\custom-profile-example.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="data\audio\*.wav" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="data\audio-v2\*.wav" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

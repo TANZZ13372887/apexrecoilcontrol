@@ -1,0 +1,110 @@
+{
+  "gameVersion": "v3.0.3.65",
+  "extractor": "RSX 2.4.0",
+  "extractorSource": "https://github.com/r-ex/rsx/releases/tag/2.4.0",
+  "inputBank": "audio/ship/general.mbnk",
+  "inputStream": "audio/ship/general_stream.mstr",
+  "processing": "Original source excerpt; stereo downmix, leading-silence trim, resample to 48000 Hz, peak normalization and short end fade. No synthesized content.",
+  "sounds": {
+    "r99": {
+      "sourceAsset": "wpn_r97_1p_wpnfire_firstshot_core_6ch_v1_01",
+      "sourceGuid": "7965fb75c3d826da",
+      "originalWavSha256": "12f99999d3cba9a876ed7711e8ff4a66ffb8b6b44d4b7f50e8f5de42f7840c3a",
+      "originalChannels": 6,
+      "originalSampleRate": 44100,
+      "excerptStartFrame": 0,
+      "outputFrames": 6720,
+      "outputSha256": "704bfa5d0b0e04463346ed5ced1ce7b2a4e25619c99fb9da5c754f6642310a0c"
+    },
+    "car": {
+      "sourceAsset": "wpn_cbr101_1p_wpnfire_firstshot_core_6ch_v2_01",
+      "sourceGuid": "1f96d419a3358bf2",
+      "originalWavSha256": "c2e514202d8ae115fb9d8f2a8d4ff7fb4fc927f7c804984020d1c4c657f104af",
+      "originalChannels": 6,
+      "originalSampleRate": 44100,
+      "excerptStartFrame": 5,
+      "outputFrames": 7680,
+      "outputSha256": "7e27bd4fb16cbea97354539f182b31efac68ceca549ba05a21ce95e4bf079bb9"
+    },
+    "prowler": {
+      "sourceAsset": "Wpn_ProwlerPDW_1p_WpnFire_FirstShot_Close_2ch_v1_01",
+      "sourceGuid": "93c4a9a9cd0c831d",
+      "originalWavSha256": "7e8d2d5bc805e948aabbf54077c83d5180f6a8c990cba8801f9f29b4c99347ea",
+      "originalChannels": 2,
+      "originalSampleRate": 48000,
+      "excerptStartFrame": 0,
+      "outputFrames": 5760,
+      "outputSha256": "22ddb0abadc852dc40b55dee781b5fe88ba17baec6d751e043a703ceff80e25c"
+    },
+    "nemesis": {
+      "sourceAsset": "Wpn_Nemesis_Single_L1_2ch_v2_01",
+      "sourceGuid": "e808c9e738b30502",
+      "originalWavSha256": "a902b630f4f134fb334c444adfbdb16c08eb17beb7906f99de7851b5bba8feca",
+      "originalChannels": 2,
+      "originalSampleRate": 48000,
+      "excerptStartFrame": 0,
+      "outputFrames": 8640,
+      "outputSha256": "6f235aa0e7906f7331c7e7f7a19377ccf777c2129217ea09261e794683524c1c"
+    },
+    "flatline": {
+      "sourceAsset": "Wpn_Vinson_1p_WpnFire_Single_Core_6ch_v1_01",
+      "sourceGuid": "abc2b27231342eca",
+      "originalWavSha256": "c3260c9b39ac1ed00ccf3e19dc702ee52b540f648d57448bf330609d5205b294",
+      "originalChannels": 6,
+      "originalSampleRate": 44100,
+      "excerptStartFrame": 0,
+      "outputFrames": 5094,
+      "outputSha256": "ceec47e3ac6bb7b388d905a29a70f6130138d07d0d634676f100f9baf7cca376"
+    },
+    "havoc": {
+      "sourceAsset": "Wpn_HavocAR_3p_WpnFire_FullAuto_Close_2ch_v1_01",
+      "sourceGuid": "f5821d222627a27c",
+      "originalWavSha256": "0f48f4d0af94b25a3d722e6a9404c3bbe0b218dbc17d90cacc47afbe6a993c45",
+      "originalChannels": 2,
+      "originalSampleRate": 48000,
+      "excerptStartFrame": 58,
+      "outputFrames": 3696,
+      "outputSha256": "a07b406b6b233ad239d5dd74bd5e3894a4416ec37e9de61b144c1ff4af71c1ca"
+    },
+    "devotion": {
+      "sourceAsset": "Wpn_Devotion_3P_WpnFire_Cls_v1_01",
+      "sourceGuid": "1133c0168ac2f0c0",
+      "originalWavSha256": "b4427f6251bd9543fa00d1ca66bd8be4777885e729e9863bdff3587e29b9e98a",
+      "originalChannels": 2,
+      "originalSampleRate": 48000,
+      "excerptStartFrame": 235,
+      "outputFrames": 7680,
+      "outputSha256": "d2863768926e616cee703055d9a9b250626671426dcad29cc3e363a96ed527cb"
+    },
+    "spitfire": {
+      "sourceAsset": "wpn_lmg_1p_wpnfire_firstshot_core_6ch_v1_01",
+      "sourceGuid": "7ca05f7aece9a5fb",
+      "originalWavSha256": "0754b4123ef49b2631bf2c812b61e3b813f8f20b523ef5c631c43a95ff3c188d",
+      "originalChannels": 6,
+      "originalSampleRate": 44100,
+      "excerptStartFrame": 0,
+      "outputFrames": 9600,
+      "outputSha256": "30d41d5739c6c85e06f2493c61d2a80c59cb0b594b4047ebb0612701450d02b6"
+    },
+    "r301": {
+      "sourceAsset": "wpn_r101_1p_wpnfire_firstshot_core_6ch_v4_01",
+      "sourceGuid": "e3db34704123ffa4",
+      "originalWavSha256": "27608ffa075de2f72619f2ddd0b97a84472935974062cfe79614eaccc968eab7",
+      "originalChannels": 6,
+      "originalSampleRate": 44100,
+      "excerptStartFrame": 0,
+      "outputFrames": 6720,
+      "outputSha256": "b84aa19d1bc06102bf06e0472facf51cee59c9724e2a03963dc391902c29b1d5"
+    },
+    "hemlok": {
+      "sourceAsset": "weapon_hemlok_elite_loop_core_1p_6ch",
+      "sourceGuid": "5aced2f4b47e66a6",
+      "originalWavSha256": "3b6ee045cdbad13b929cb6beb7bddf01483295fd8a793c64e779cde24fecf880",
+      "originalChannels": 6,
+      "originalSampleRate": 48000,
+      "excerptStartFrame": 0,
+      "outputFrames": 6233,
+      "outputSha256": "931bcac9bae3989de35b7c8da40e724ea8487b106ec73309a38bc649e56c5f93"
+    }
+  }
+}

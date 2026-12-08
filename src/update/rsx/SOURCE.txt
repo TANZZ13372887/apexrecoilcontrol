@@ -1,0 +1,4 @@
+RSX 2.4.0, unmodified CLI executable from r-ex/rsx.
+Release and corresponding source: https://github.com/r-ex/rsx/releases/tag/2.4.0
+Source archive: https://github.com/r-ex/rsx/archive/refs/tags/2.4.0.tar.gz
+License: GNU AGPLv3 (LICENSE). See thirdpartylegalnotices.txt for bundled dependencies.

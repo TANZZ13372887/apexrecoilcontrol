@@ -1,0 +1,38 @@
+<Window x:Class="ApexTrace.RecordingWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="游戏内枪声实录" Width="820" Height="700"
+ MinWidth="720" MinHeight="610" WindowStartupLocation="CenterOwner" Background="{DynamicResource DialogBase}" Foreground="{DynamicResource Text}">
+ <ScrollViewer VerticalScrollBarVisibility="Auto">
+  <StackPanel Margin="25">
+   <TextBlock x:Name="TitleLabel" FontSize="23" FontWeight="SemiBold" Foreground="{DynamicResource BlueLabel}"/>
+   <TextBlock Text="直接录下游戏最终输出的声音，作为这把枪的练习音源。1.00× 保留录音原有音高与音色。" TextWrapping="Wrap" Margin="0,10,0,12"/>
+   <Border Background="{DynamicResource SegmentFill}" CornerRadius="17" Padding="13" Margin="0,0,0,15">
+    <TextBlock Text="1. 先进入 Apex 训练场，拿好这把枪，装最高等级弹匣。&#10;2. 选择游戏正在使用的输出设备；关闭背景音乐、语音及其他程序声音。&#10;3. 点“5 秒后开始录制”后切回游戏，约 6 秒后开枪，打完一整梭。&#10;4. 程序录制 15 秒后自动停止。回来试听，调整起止时间，确认后保存。&#10;&#10;只录所选设备的扬声器输出，不使用麦克风。录音仅保存在本机 recordings 文件夹。"
+       TextWrapping="Wrap" FontSize="12" LineHeight="21"/>
+   </Border>
+   <TextBlock Text="游戏声音输出设备" Margin="0,0,0,6"/>
+   <ComboBox x:Name="DeviceBox" Padding="7" Margin="0,0,0,12"/>
+   <WrapPanel>
+    <Button x:Name="RecordButton" Content="5 秒后开始录制" Padding="14,9" Margin="0,0,10,0"/>
+    <Button x:Name="StopButton" Content="停止录制 / 试听" Padding="14,9" IsEnabled="False"/>
+    <Button x:Name="ImportWaveButton" Content="导入已有 WAV" Padding="14,9" Margin="10,0,0,0"/>
+   </WrapPanel>
+   <TextBlock x:Name="CaptureStatus" Text="尚未录制。点击开始按钮后才会采集声音。" TextWrapping="Wrap" Margin="0,12,0,12" Foreground="{DynamicResource Warning}"/>
+   <Border Background="#1D293D" BorderBrush="{DynamicResource ControlEdge}" BorderThickness="1" CornerRadius="14">
+    <Canvas x:Name="WaveCanvas" Height="115" ClipToBounds="True"/>
+   </Border>
+   <TextBlock Text="把起点调到第一发枪声之前，终点保留完整一梭及尾音。自动定位仅供参考，可微调。" TextWrapping="Wrap" FontSize="11" Foreground="{DynamicResource Subtle}" Margin="0,8,0,12"/>
+   <WrapPanel>
+    <TextBlock Text="起点（秒）" VerticalAlignment="Center"/>
+    <TextBox x:Name="StartBox" Text="0" Width="80" Padding="7" Margin="8,0,17,0" AutomationProperties.Name="录音裁剪起点"/>
+    <TextBlock Text="终点（秒）" VerticalAlignment="Center"/>
+    <TextBox x:Name="EndBox" Text="0" Width="80" Padding="7" Margin="8,0,17,0" AutomationProperties.Name="录音裁剪终点"/>
+    <Button x:Name="DetectButton" Content="自动定位起点" Padding="10,6" IsEnabled="False"/>
+   </WrapPanel>
+   <WrapPanel Margin="0,17,0,0">
+    <Button x:Name="PreviewButton" Content="试听裁剪结果" Padding="14,10" IsEnabled="False" Margin="0,0,12,0"/>
+    <Button x:Name="SaveButton" Content="保存并用于这把枪" Padding="14,10" IsEnabled="False"/>
+   </WrapPanel>
+   <TextBlock Text="录制期间保留此窗口；切到游戏不会停止录制。关闭窗口会停止采集。录音可含同设备的其他声音，请在保存前试听确认。" TextWrapping="Wrap" FontSize="11" Foreground="{DynamicResource Subtle}" Margin="0,15,0,0"/>
+  </StackPanel>
+ </ScrollViewer>
+</Window>

@@ -1,0 +1,121 @@
+{
+  "gameVersion": "v3.0.3.65",
+  "checkedOn": "2026-10-25",
+  "resource": "resource/ui/menus/panels/advanced_look_controls.res",
+  "exportSha256": "75ba374707c9dd8a089d2738af84a9ddd8652dfb4300ef1e5266cc3871731d8e",
+  "extractor": "RSX 2.4.0; read-only extraction",
+  "ranges": [
+    {
+      "control": "SldGamepadCustomDeadzoneIn",
+      "command": "gamepad_custom_deadzone_in",
+      "minValue": 0.0,
+      "maxValue": 0.5,
+      "stepSize": 0.025
+    },
+    {
+      "control": "SldGamepadCustomDeadzoneOut",
+      "command": "gamepad_custom_deadzone_out",
+      "minValue": 0.01,
+      "maxValue": 0.3,
+      "stepSize": 0.01
+    },
+    {
+      "control": "SldGamepadCustomCurve",
+      "command": "gamepad_custom_curve",
+      "minValue": 0.0,
+      "maxValue": 30.0,
+      "stepSize": 1.0
+    },
+    {
+      "control": "SldGamepadCustomHipYaw",
+      "command": "gamepad_custom_hip_yaw",
+      "minValue": 0.0,
+      "maxValue": 500.0,
+      "stepSize": 10.0
+    },
+    {
+      "control": "SldGamepadCustomHipPitch",
+      "command": "gamepad_custom_hip_pitch",
+      "minValue": 0.0,
+      "maxValue": 500.0,
+      "stepSize": 10.0
+    },
+    {
+      "control": "SldGamepadCustomHipTurnYaw",
+      "command": "gamepad_custom_hip_turn_yaw",
+      "minValue": 0.0,
+      "maxValue": 250.0,
+      "stepSize": 10.0
+    },
+    {
+      "control": "SldGamepadCustomHipTurnPitch",
+      "command": "gamepad_custom_hip_turn_pitch",
+      "minValue": 0.0,
+      "maxValue": 250.0,
+      "stepSize": 10.0
+    },
+    {
+      "control": "SldGamepadCustomHipTurnTime",
+      "command": "gamepad_custom_hip_turn_time",
+      "minValue": 0.0,
+      "maxValue": 1.0,
+      "stepSize": 0.05
+    },
+    {
+      "control": "SldGamepadCustomHipTurnDelay",
+      "command": "gamepad_custom_hip_turn_delay",
+      "minValue": 0.0,
+      "maxValue": 1.0,
+      "stepSize": 0.05
+    },
+    {
+      "control": "SldGamepadCustomADSYaw",
+      "command": "gamepad_custom_ads_yaw",
+      "minValue": 0.0,
+      "maxValue": 500.0,
+      "stepSize": 10.0
+    },
+    {
+      "control": "SldGamepadCustomADSPitch",
+      "command": "gamepad_custom_ads_pitch",
+      "minValue": 0.0,
+      "maxValue": 500.0,
+      "stepSize": 10.0
+    },
+    {
+      "control": "SldGamepadCustomADSTurnYaw",
+      "command": "gamepad_custom_ads_turn_yaw",
+      "minValue": 0.0,
+      "maxValue": 250.0,
+      "stepSize": 10.0
+    },
+    {
+      "control": "SldGamepadCustomADSTurnPitch",
+      "command": "gamepad_custom_ads_turn_pitch",
+      "minValue": 0.0,
+      "maxValue": 250.0,
+      "stepSize": 10.0
+    },
+    {
+      "control": "SldGamepadCustomADSTurnTime",
+      "command": "gamepad_custom_ads_turn_time",
+      "minValue": 0.0,
+      "maxValue": 1.0,
+      "stepSize": 0.05
+    },
+    {
+      "control": "SldGamepadCustomADSTurnDelay",
+      "command": "gamepad_custom_ads_turn_delay",
+      "minValue": 0.0,
+      "maxValue": 1.0,
+      "stepSize": 0.05
+    }
+  ],
+  "runtimeModel": "Training approximation: radial deadzone, analytic response and ramp integration. Ranges are verified; Apex runtime transfer functions are not verified.",
+  "excluded": [
+    "normal look sensitivity",
+    "trigger threshold setting",
+    "inverted look",
+    "target compensation (no targets)"
+  ]
+}
