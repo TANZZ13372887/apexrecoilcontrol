@@ -1,5 +1,7 @@
 # apexrecoilcontrol 1.9.2 · 压枪轨迹练习器
 
+[下载 Windows 10/11 x64 便携版（ZIP）](https://github.com/TANZZ13372887/apexrecoilcontrol/releases/download/v1.9.2/apexrecoilcontrol-1.9.2-win-x64.zip) · [版本说明与 SHA-256 校验文件](https://github.com/TANZZ13372887/apexrecoilcontrol/releases/tag/v1.9.2)
+
 Windows 10/11 x64 独立练习器。完整压枪补偿路径全程可见，由你操作鼠标或右摇杆跟随引导点；练习画布没有靶子。保留 10 把枪、13 种模式、最高等级弹匣、1×–4× 倍镜、FOV 70–120，以及游戏枪声录制与校准功能。
 
 在 Steam 完成 Apex 更新后，点击窗口右上角、深浅色切换按钮左侧的「更新弹道」。按钮会启动同目录的 `update.exe`，也可以直接双击该文件运行。更新器会核对 Steam 公开构建号，再只读提取本机枪械配置，重算每把枪的完整开镜基础轨迹。看到保存成功后重新打开练习器，即可使用新数据。找不到游戏时，可把 Apex 安装文件夹拖到更新器上。
